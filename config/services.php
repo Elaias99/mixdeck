@@ -35,14 +35,16 @@ return [
         ],
     ],
 
-    'music_library' => [
-        'name' => env('MUSIC_LIBRARY_NAME', 'Biblioteca musical'),
-        'url' => env('MUSIC_LIBRARY_URL'),
-        'api_key' => env('MUSIC_LIBRARY_API_KEY'),
-        'username' => env('MUSIC_LIBRARY_USERNAME'),
-        'password' => env('MUSIC_LIBRARY_PASSWORD'),
-        'client' => env('MUSIC_LIBRARY_CLIENT', 'mixdeck'),
-        'version' => env('MUSIC_LIBRARY_VERSION', '1.16.1'),
+    'cobalt' => [
+        'url' => env(
+            'COBALT_URL',
+            'http://localhost:9000'
+        ),
+    ],
+
+    'ytdlp' => [
+        'binary' => env('YTDLP_BINARY')
+            ?: base_path('tools/yt-dlp.exe'),
     ],
 
 ];
